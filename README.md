@@ -48,5 +48,3 @@ Three machine learning algorithms were evaluated and compared. Logistic Regressi
 ## Conclusion
 This project demonstrates how Machine Learning can help identify customers who may leave a company. It also compares different classification algorithms to understand their performance.
 
-## Author
-B.Tech CSE (AI/ML) Student
